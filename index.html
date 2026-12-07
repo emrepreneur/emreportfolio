@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Emre Kucuksahin, work</title>
-<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a product person's portfolio, calm and confident, work first.
    IDEA: a designer's review board, the before and after pinned side by side.
    PICTURE: a live before/after slider on real synch screens.
-   COLOUR and TYPE: white and ink, one vermilion accent; Hanken Grotesk throughout.
+   COLOUR and TYPE: white and ink, one ultramarine accent, kept apart from the product brands; Hanken Grotesk throughout.
    LAYOUT: full-width bands per case study, text column beside the visuals. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111012);--soft:light-dark(#f4f2f0,#1b191c);--ink:light-dark(#16120f,#f2efec);--mute:light-dark(#5f5753,#aaa29d);--line:light-dark(#e6e1dd,#2c292d);--acc:light-dark(#d23c1e,#ff6a48)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111012);--soft:light-dark(#f4f2f0,#1b191c);--ink:light-dark(#16120f,#f2efec);--mute:light-dark(#5f5753,#aaa29d);--line:light-dark(#e6e1dd,#2c292d);--acc:light-dark(#2f43d1,#8e9bff)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
@@ -92,7 +92,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
   <h1>Marketing professional who designs and ships <span>product.</span></h1>
   <p class="lede">I have spent six years in brand, growth and go-to-market work in Istanbul and Berlin. Lately most of my time goes into the product itself: redesigning the synch app, launching its paid search feature, and building Punkto, my own news product, from idea to live site.</p>
   <p class="lede">These three case studies show how I work: start from the user and the business goal, make the decision, then make it look and read right.</p>
-  <div class="facts"><div><b>6 yrs</b>brand, growth, GTM</div><div><b>74</b>app screens redesigned</div><div><b>3+1</b>Punkto editions, built solo</div></div>
+  <div class="facts"><div><b>6 yrs</b>brand, growth, GTM</div><div><b>74</b>app screens redesigned</div><div><b>3</b>languages in Punkto, built solo</div></div>
  </div>
  <div class="stage" aria-hidden="true"><img src="img/store-2.webp" alt=""><img src="img/store-1.webp" alt=""><img src="img/store-3.webp" alt=""></div>
 </div></section>
@@ -125,11 +125,11 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <section class="band case" id="synch-app"><div class="wrap">
  <div class="kicker">synch, AI dating coach app · 2026</div>
  <h2>Making a working app feel like the brand it advertises</h2>
- <div class="meta"><span><b>Role</b> design direction and UX decisions, as Marketing Lead</span><span><b>Team</b> Umut (front end), Tolga (backend)</span><span><b>Tools</b> Figma, AI-assisted design workflow</span></div>
+ <div class="meta"><span><b>Role</b> design direction and UX decisions, as Marketing Lead</span><span><b>Tools</b> Figma, Claude</span></div>
  <div class="split">
   <div>
    <p>synch's ads, website and social channels spoke one premium language. The app spoke another: a brown palette nobody chose, buttons and cards that looked like defaults, and a match report that scored people with a big red number and a pixel heart. New users met the ads first and the app second, and the gap showed.</p>
-   <p>I kept every layout close to what was already in code, so Umut could ship it without a rebuild, and changed the visual language around it. The old logo stayed exactly as it is. The result is a v2 system of 32 shared components applied to all 74 screens, with a UX note beside each section explaining what changed and what still needed a team decision.</p>
+   <p>I kept every layout close to what was already in code, so Umut could ship it without a rebuild, and changed the visual language around it. The old logo stayed exactly as it is. The result is a v2 system of 32 shared components applied to all 74 screens.</p>
    <ul class="why" id="why"></ul>
   </div>
   <div>
@@ -201,12 +201,12 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <section class="band case" id="punkto"><div class="wrap">
  <div class="kicker">Punkto · my own product · 2026</div>
  <h2>Punkto: Germany's news, every morning, in your language</h2>
- <div class="meta"><span><b>Role</b> founder and product lead</span><span><b>Live</b> <a href="https://www.punkto.fyi">punkto.fyi</a></span><span><b>Stack</b> Next.js, Postgres, OpenAI, Vercel</span></div>
+ <div class="meta"><span><b>Role</b> founder and product lead</span><span><b>Live</b> <a href="https://www.punkto.fyi">punkto.fyi</a></span><span><b>Built with</b> Claude Code, Codex, GitHub, Vercel</span></div>
  <div class="split">
   <div class="browser"><div class="bar"><i></i><i></i><i></i>&nbsp; punkto.fyi/en</div><img src="img/punkto-en.webp" alt="Punkto home page in English: the most important German news, every morning" loading="lazy"></div>
   <div>
    <p>Turkish speakers and expats in Germany follow the news in a language that is not theirs. Punkto gathers the day's important German stories from many outlets, removes duplicates and turns them into one short digest in Turkish, English and German, with a line on why each story matters.</p>
-   <p>I designed the product end to end and built it by directing AI coding agents, then checked their work against the code and production data myself. That is how I caught a cron authentication bypass, a data scoping bug, a timeout under load and misclassified categories.</p>
+   <p>I designed the product end to end and built it by directing AI coding agents, then checked their work against the code and production data myself. That is how I caught an authentication gap in scheduled jobs, a data scoping bug, a timeout under load and misclassified categories.</p>
    <ol class="steps"><li>Collect stories from trusted outlets</li><li>Merge duplicates by meaning, rank by source trust and corroboration</li><li>Summarise, explain why it matters, translate</li><li>A simplified A2 German edition for learners</li></ol>
    <p class="mute" style="margin-top:18px">Growth so far has been fully organic, through SEO and community.</p>
   </div>
@@ -238,7 +238,7 @@ footer h2{max-width:20ch}
 
 <footer class="band"><div class="wrap">
  <h2>Product marketing, growth, and the product itself.</h2>
- <p class="mute" style="margin:0">Emre Kucuksahin · Berlin · BA Advertising Design and Communication, Yeditepe University</p>
+ <p class="mute" style="margin:0">Emre Kucuksahin · Berlin · Turkish, English, German (B1) · BA Advertising Design and Communication, Yeditepe University</p>
 </div></footer>
 
 <script>
