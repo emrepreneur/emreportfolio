@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emre Kucuksahin, work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a product person's portfolio, calm and confident, work first.
+   IDEA: a designer's review board, the before and after pinned side by side.
+   PICTURE: a live before/after slider on real synch screens.
+   COLOUR and TYPE: white and ink, one vermilion accent; Hanken Grotesk throughout.
+   LAYOUT: full-width bands per case study, text column beside the visuals. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111012);--soft:light-dark(#f4f2f0,#1b191c);--ink:light-dark(#16120f,#f2efec);--mute:light-dark(#5f5753,#aaa29d);--line:light-dark(#e6e1dd,#2c292d);--acc:light-dark(#d23c1e,#ff6a48)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,96px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800;letter-spacing:-.02em}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 14px;max-width:62ch}
+a{color:var(--acc)}
+.mute{color:var(--mute)}
+.scroll{overflow-x:auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px max(5vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);z-index:5}
+.top b{font-weight:800}
+.top nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+.top nav a{color:var(--ink);text-decoration:none}.top nav a:hover{color:var(--acc)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,68px);font-weight:800;letter-spacing:-.03em;margin-bottom:22px}
+.hero h1 span{color:var(--acc)}
+.lede{font-size:clamp(18px,1.6vw,20px);color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px;max-width:560px}
+.facts div{border-top:2px solid var(--ink);padding-top:10px;font-size:14px;color:var(--mute)}
+.facts b{display:block;font-size:26px;color:var(--ink);line-height:1.1}
+.stage{position:relative;height:clamp(380px,46vw,560px)}
+.stage img{position:absolute;width:42%;border-radius:22px;box-shadow:0 24px 60px -20px rgba(40,10,10,.35);border:1px solid var(--line)}
+.stage img:nth-child(1){left:0;top:10%;transform:rotate(-5deg)}
+.stage img:nth-child(2){left:29%;top:0;z-index:2}
+.stage img:nth-child(3){right:0;top:12%;transform:rotate(5deg)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.stage{height:auto;aspect-ratio:1/1}}
+</style>
+<style>
+.pp{display:none}
+@media print{
+ :root{color-scheme:light}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ @page{size:A4 landscape;margin:10mm}
+ body{font-size:13px}
+ .top{position:static;backdrop-filter:none}.top nav{display:none}
+ .band{padding:22px 0}
+ .hero h1{font-size:40px}
+ .stage{height:340px}
+ .tabs,.ba,.hint,#why,.nav2{display:none}
+ #synch-app .split>div:last-child{display:none}
+ .pp{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;margin-top:18px}
+ .pp .row{display:grid;grid-template-columns:100px 100px minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line);break-inside:avoid;font-size:11.5px;line-height:1.45}
+ .pp h3{font-size:15px}
+ .strip img{max-height:290px;object-fit:cover;object-position:top}
+ .browser img{max-height:330px;object-fit:cover;object-position:top}
+ .split{margin-top:16px}
+ .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+ #synch-app .split{grid-template-columns:1fr!important}
+ .nav2{display:none!important}
+ .strip img{max-height:250px}
+ .pp img{width:100%;border-radius:12px;border:1px solid var(--line)}
+ .pp small{display:block;font-size:11px;color:var(--mute);margin-bottom:4px}
+ .pp ul{margin:6px 0 0;padding-left:16px}.pp li{margin-bottom:6px}
+ .strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible;gap:10px}
+ .strip figure{flex:none;width:auto;min-width:0}
+ .hero h1{font-size:44px}
+ .case{break-before:page}
+ .cols,.timeline>div,.split,.browser{break-inside:avoid}
+}
+</style>
+<header class="top"><b>Emre Kucuksahin</b><nav class="scroll"><a href="#synch-app">synch app redesign</a><a href="#ask-lily">ask Lily launch</a><a href="#punkto">Punkto</a><a href="#earlier">Earlier work</a></nav></header>
+
+<section class="band"><div class="wrap hero">
+ <div>
+  <h1>Marketing professional who designs and ships <span>product.</span></h1>
+  <p class="lede">I have spent six years in brand, growth and go-to-market work in Istanbul and Berlin. Lately most of my time goes into the product itself: redesigning the synch app, launching its paid search feature, and building Punkto, my own news product, from idea to live site.</p>
+  <p class="lede">These three case studies show how I work: start from the user and the business goal, make the decision, then make it look and read right.</p>
+  <div class="facts"><div><b>6 yrs</b>brand, growth, GTM</div><div><b>74</b>app screens redesigned</div><div><b>3+1</b>Punkto editions, built solo</div></div>
+ </div>
+ <div class="stage" aria-hidden="true"><img src="img/store-2.webp" alt=""><img src="img/store-1.webp" alt=""><img src="img/store-3.webp" alt=""></div>
+</div></section>
+
+<style>
+.case{border-top:1px solid var(--line)}
+.kicker{font-size:15px;font-weight:600;color:var(--acc);margin-bottom:12px}
+.split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:34px}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 6px;font-size:15px;color:var(--mute)}
+.meta b{color:var(--ink);font-weight:600}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs button:focus-visible,.ba input:focus-visible+.knob{outline:3px solid var(--acc);outline-offset:2px}
+.ba{position:relative;max-width:400px;margin:0 auto;border-radius:28px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 30px 70px -30px rgba(40,10,10,.35);--p:50%}
+.ba img{display:block;width:100%;height:auto}
+.ba .after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--p))}
+.ba .after img{height:100%;object-fit:cover;object-position:top}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.knob{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:var(--acc);pointer-events:none}
+.knob::after{content:"";position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:var(--acc);box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.lbl{position:absolute;top:12px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(22,18,15,.78);color:#fff;pointer-events:none}
+.lbl.l{left:12px}.lbl.r{right:12px;background:var(--acc)}
+.hint{text-align:center;font-size:14px;margin-top:12px}
+.why{margin:0;padding:0;list-style:none}
+.why li{padding:14px 0;border-bottom:1px solid var(--line)}
+.why li b{display:block;margin-bottom:2px}
+</style>
+<section class="band case" id="synch-app"><div class="wrap">
+ <div class="kicker">synch, AI dating coach app · 2026</div>
+ <h2>Making a working app feel like the brand it advertises</h2>
+ <div class="meta"><span><b>Role</b> design direction and UX decisions, as Marketing Lead</span><span><b>Team</b> Umut (front end), Tolga (backend)</span><span><b>Tools</b> Figma, AI-assisted design workflow</span></div>
+ <div class="split">
+  <div>
+   <p>synch's ads, website and social channels spoke one premium language. The app spoke another: a brown palette nobody chose, buttons and cards that looked like defaults, and a match report that scored people with a big red number and a pixel heart. New users met the ads first and the app second, and the gap showed.</p>
+   <p>I kept every layout close to what was already in code, so Umut could ship it without a rebuild, and changed the visual language around it. The old logo stayed exactly as it is. The result is a v2 system of 32 shared components applied to all 74 screens, with a UX note beside each section explaining what changed and what still needed a team decision.</p>
+   <ul class="why" id="why"></ul>
+  </div>
+  <div>
+   <div class="tabs" role="tablist" aria-label="Screen to compare" id="tabs"></div>
+   <div class="ba" id="ba">
+    <img id="imgB" src="img/before-signin.webp" alt="synch sign in screen before the redesign">
+    <div class="after"><img id="imgA" src="img/after-signin.webp" alt="synch sign in screen after the redesign"></div>
+    <span class="lbl l">Before</span><span class="lbl r">After</span>
+    <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" id="rng">
+    <span class="knob"></span>
+   </div>
+   <p class="hint mute">Drag across the screen to compare. Profile photos replaced with initials for privacy.</p>
+  </div>
+ </div>
+ <div class="pp" id="pp"></div>
+</div></section>
+
+<style>
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;margin-top:30px}
+.strip figure{flex:0 0 clamp(200px,24vw,260px);margin:0;scroll-snap-align:start}
+.strip img{width:100%;border-radius:18px;border:1px solid var(--line);display:block}
+.strip figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.nav2{display:flex;gap:8px;justify-content:flex-end}
+.nav2 button{font:inherit;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-size:18px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
+.cols h3{margin-bottom:8px}
+.cols p{font-size:16px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.stat{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:6px 0 10px}
+.stat b{font-size:40px;font-weight:800;color:var(--acc);line-height:1}
+</style>
+<section class="band case" id="ask-lily" style="background:var(--soft)"><div class="wrap">
+ <div class="kicker">synch · launch of a paid feature</div>
+ <h2>ask Lily: naming, launching and selling a $0.99 search</h2>
+ <div class="meta"><span><b>Role</b> product marketing lead, positioning, creative and launch plan</span><span><b>Market</b> United States</span></div>
+ <div class="split" style="margin-top:24px">
+  <p>synch built a search where you describe the person you want and Lily, the AI coach, finds the few who fit. My job was to turn a working feature into something people understand in two seconds and pay for. I named it, wrote the positioning, set the visual concept, planned two back-to-back launches and redesigned the App Store page around it.</p>
+  <p>The store set below replaces screenshots that opened on a login screen and had nothing to do with the brand. Each frame sells one benefit with a real v2 screen, in the same type and colour as the app.</p>
+ </div>
+ <div class="nav2"><button type="button" aria-label="Previous screenshot" data-d="-1">&larr;</button><button type="button" aria-label="Next screenshot" data-d="1">&rarr;</button></div>
+ <div class="strip" id="strip" tabindex="0" aria-label="App Store screenshots">
+  <figure><img src="img/store-1.webp" alt="App Store frame: Find your match, not just a match" loading="lazy"><figcaption>The promise, with the match cards up front</figcaption></figure>
+  <figure><img src="img/store-2.webp" alt="App Store frame: Tell Lily who you're looking for" loading="lazy"><figcaption>ask Lily results, unlocked for 24 hours</figcaption></figure>
+  <figure><img src="img/store-3.webp" alt="App Store frame: Every match comes with a reason" loading="lazy"><figcaption>The match moment, with Lily's reason</figcaption></figure>
+  <figure><img src="img/store-5.webp" alt="App Store frame: A coach who remembers you" loading="lazy"><figcaption>Proposed Lily-first home</figcaption></figure>
+  <figure><img src="img/store-7.webp" alt="App Store frame: Lily works in Claude and ChatGPT" loading="lazy"><figcaption>The assistant connector launch</figcaption></figure>
+ </div>
+ <div class="cols">
+  <div><h3>Naming and positioning</h3><p>"ask Lily" as the feature name, "by character" and "by look" as the two ways to search. Plain words a user would say out loud, built around the coach people already knew.</p></div>
+  <div><h3>One concept for every asset</h3><p>"The crowd": many people scanned, the few who fit lit up. It carried the carousel, Reel, stories, LinkedIn visual and blog art, so every channel told the same story.</p></div>
+  <div><h3>Launch and measurement</h3><p>Two launches sequenced so the revenue feature went first. I set up deep links per channel in AppsFlyer and wrote the tracking brief for the developers.</p></div>
+ </div>
+ <div class="cols">
+  <div><h3>Paid test, earlier</h3><div class="stat"><b>~$2.50</b><span class="mute">cost per download</span></div><p>A four-angle Meta test in New York, against roughly $7 considered good for the category. Low-CTR angles were switched off on day 10.</p></div>
+  <div><h3>Product proposal</h3><p>"The more you talk to Lily, the better your matches." Five proposals that put Lily at the centre of the app, with screens, owners and an order to build them in.</p></div>
+  <div><h3>What I learned</h3><p>A good feature with a vague name sells poorly. Most of the work was cutting words until the benefit was obvious, then making the visuals prove it.</p></div>
+ </div>
+</div></section>
+
+<style>
+.browser{border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 70px -30px rgba(20,20,40,.35);background:#fff}
+.browser .bar{display:flex;gap:6px;align-items:center;padding:10px 14px;background:light-dark(#efedeb,#222);font-size:13px;color:var(--mute)}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:var(--line);display:inline-block}
+.browser img{display:block;width:100%}
+.steps{counter-reset:s;margin:20px 0 0;padding:0;list-style:none}
+.steps li{display:flex;gap:12px;padding:8px 0;font-size:16px}
+.steps li::before{counter-increment:s;content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;display:grid;place-items:center;margin-top:1px}
+</style>
+<section class="band case" id="punkto"><div class="wrap">
+ <div class="kicker">Punkto · my own product · 2026</div>
+ <h2>Punkto: Germany's news, every morning, in your language</h2>
+ <div class="meta"><span><b>Role</b> founder and product lead</span><span><b>Live</b> <a href="https://www.punkto.fyi">punkto.fyi</a></span><span><b>Stack</b> Next.js, Postgres, OpenAI, Vercel</span></div>
+ <div class="split">
+  <div class="browser"><div class="bar"><i></i><i></i><i></i>&nbsp; punkto.fyi/en</div><img src="img/punkto-en.webp" alt="Punkto home page in English: the most important German news, every morning" loading="lazy"></div>
+  <div>
+   <p>Turkish speakers and expats in Germany follow the news in a language that is not theirs. Punkto gathers the day's important German stories from many outlets, removes duplicates and turns them into one short digest in Turkish, English and German, with a line on why each story matters.</p>
+   <p>I designed the product end to end and built it by directing AI coding agents, then checked their work against the code and production data myself. That is how I caught a cron authentication bypass, a data scoping bug, a timeout under load and misclassified categories.</p>
+   <ol class="steps"><li>Collect stories from trusted outlets</li><li>Merge duplicates by meaning, rank by source trust and corroboration</li><li>Summarise, explain why it matters, translate</li><li>A simplified A2 German edition for learners</li></ol>
+   <p class="mute" style="margin-top:18px">Growth so far has been fully organic, through SEO and community.</p>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:30px}
+.timeline div{border-top:2px solid var(--ink);padding-top:12px}
+.timeline small{display:block;color:var(--mute);font-size:14px}
+.timeline h3{margin:4px 0 8px}
+.timeline p{font-size:16px}
+@media(max-width:860px){.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.timeline{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end}
+footer h2{max-width:20ch}
+</style>
+<section class="band case" id="earlier" style="background:var(--soft)"><div class="wrap">
+ <div class="kicker">Before synch</div>
+ <h2>Earlier work</h2>
+ <div class="timeline">
+  <div><small>synch · 2025 to now</small><h3>Founding team, Marketing Lead</h3><p>Built the brand from zero and the growth engine behind it: positioning, paid social with UGC, SEO, lifecycle and launches.</p></div>
+  <div><small>KOBIL, Istanbul Senin · 2022 to 2024</small><h3>Marketing Executive</h3><p>City super app. When the agency launch creative failed on digital, my team rebuilt it in three days and the A/B winner beat targets. A notification flow I proposed lifted first-week retention by about 15%.</p></div>
+  <div><small>Karaca · 2020 to 2021</small><h3>360 campaigns</h3><p>One of Turkey's leading household brands. Campaigns with 50+ creators, celebrities and agencies.</p></div>
+  <div><small>Anadolu Efes, FUT Esports · 2017 to 2019</small><h3>Where it started</h3><p>Brand management on Bomonti, and promoting FIFA and PUBG teams for one of Turkey's biggest esports organisations.</p></div>
+ </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+ <h2>Product marketing, growth, and the product itself.</h2>
+ <p class="mute" style="margin:0">Emre Kucuksahin · Berlin · BA Advertising Design and Communication, Yeditepe University</p>
+</div></footer>
+
+<script>
+{
+const pairs=[
+ {k:'signin',t:'Sign in',why:[['Brand colour, finally','The brown nobody had chosen became synch red, the same as the ads and the site.'],['One clear primary action','Login is the only filled button. The four social options step back as outlined pills.'],['Small text links in brand colour','"Forgot your password?" and "Create one" read as links instead of grey labels.']]},
+ {k:'home',t:'Home',why:[['A primary action that looks like one','Continuing the chat with Lily is the reason to open the app, so it gets the gradient and the shadow.'],['Cards instead of coloured blocks','Pink slabs became white cards with a fine border, which reads more premium and scans faster.'],['Same layout, new language','Nothing moved, so the front end could ship it without restructuring the screen.']]},
+ {k:'matches',t:'Matches',why:[['Consistent button hierarchy','"Check report" is primary, "Send message" secondary, on every card.'],['Brand red for the active state','The page title and the active tab now use the brand colour instead of brown.']]},
+ {k:'report',t:'Match report',why:[['No more scoring people with a number','"53" and a pixel heart felt like a grade. A gauge with a label like "Good fit" says the same thing more kindly.'],['Plain section names','"Core Values Alignment" became "Core values". Orange score chips became small gauges.'],['Balanced feedback buttons','"No" was the loudest button on the screen. Now "Yes" leads and "No" is neutral.'],['Lily has a voice','The summary is labelled "Lily\'s take", so users know who is talking.']]}
+];
+const tabs=document.getElementById('tabs'),why=document.getElementById('why'),ba=document.getElementById('ba'),rng=document.getElementById('rng'),B=document.getElementById('imgB'),A=document.getElementById('imgA');
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+tabs.innerHTML=pairs.map((p,i)=>`<button type="button" role="tab" aria-selected="${i===0}" data-i="${i}">${esc(p.t)}</button>`).join('');
+function show(i){const p=pairs[i];B.src=`img/before-${p.k}.webp`;A.src=`img/after-${p.k}.webp`;B.alt=`synch ${p.t} screen before the redesign`;A.alt=`synch ${p.t} screen after the redesign`;
+ why.innerHTML=p.why.map(w=>`<li><b>${esc(w[0])}</b><span class="mute">${esc(w[1])}</span></li>`).join('');
+ tabs.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));rng.value=50;ba.style.setProperty('--p','50%');}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+rng.addEventListener('input',()=>ba.style.setProperty('--p',rng.value+'%'));
+show(0);
+document.getElementById('pp').innerHTML=pairs.map(p=>`<div class="row"><div><small>Before</small><img src="img/before-${p.k}.webp" alt=""></div><div><small>After</small><img src="img/after-${p.k}.webp" alt=""></div><div><h3>${esc(p.t)}</h3><ul>${p.why.map(w=>`<li><b>${esc(w[0])}.</b> ${esc(w[1])}</li>`).join('')}</ul></div></div>`).join('');
+const strip=document.getElementById('strip');
+const step=d=>{const f=strip.querySelector('figure');strip.scrollBy({left:d*(f.offsetWidth+16),behavior:'smooth'})};
+document.querySelectorAll('.nav2 button').forEach(b=>b.addEventListener('click',()=>step(+b.dataset.d)));
+strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+}
+</script>
+</body>
+</html>
