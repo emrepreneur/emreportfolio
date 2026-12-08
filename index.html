@@ -194,6 +194,10 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .browser .bar{display:flex;gap:6px;align-items:center;padding:10px 14px;background:light-dark(#efedeb,#222);font-size:13px;color:var(--mute)}
 .browser .bar i{width:10px;height:10px;border-radius:50%;background:var(--line);display:inline-block}
 .browser img{display:block;width:100%}
+.mode{margin-left:auto;display:flex;gap:4px;background:light-dark(#e2dfdc,#333);border-radius:999px;padding:3px}
+.mode button{font:inherit;font-size:12px;font-weight:600;border:0;border-radius:999px;padding:4px 12px;min-height:28px;background:transparent;color:var(--mute);cursor:pointer}
+.mode button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+.mode button:focus-visible{outline:2px solid var(--acc)}
 .steps{counter-reset:s;margin:20px 0 0;padding:0;list-style:none}
 .steps li{display:flex;gap:12px;padding:8px 0;font-size:16px}
 .steps li::before{counter-increment:s;content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;display:grid;place-items:center;margin-top:1px}
@@ -203,7 +207,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
  <h2>Punkto: Germany's news, every morning, in your language</h2>
  <div class="meta"><span><b>Role</b> founder and product lead</span><span><b>Live</b> <a href="https://www.punkto.fyi">punkto.fyi</a></span><span><b>Built with</b> Claude Code, Codex, GitHub, Vercel</span></div>
  <div class="split">
-  <div class="browser"><div class="bar"><i></i><i></i><i></i>&nbsp; punkto.fyi/en</div><img src="img/punkto-en.webp" alt="Punkto home page in English: the most important German news, every morning" loading="lazy"></div>
+  <div class="browser"><div class="bar"><i></i><i></i><i></i>&nbsp; punkto.fyi/en<span class="mode" role="group" aria-label="Theme"><button type="button" aria-pressed="true" data-m="light">Light</button><button type="button" aria-pressed="false" data-m="dark">Dark</button></span></div><img id="pimg" src="img/punkto-light.webp" alt="Punkto home page in English, light mode" loading="lazy"></div>
   <div>
    <p>Turkish speakers and expats in Germany follow the news in a language that is not theirs. Punkto gathers the day's important German stories from many outlets, removes duplicates and turns them into one short digest in Turkish, English and German, with a line on why each story matters.</p>
    <p>I designed the product end to end and built it by directing AI coding agents, then checked their work against the code and production data myself. That is how I caught an authentication gap in scheduled jobs, a data scoping bug, a timeout under load and misclassified categories.</p>
@@ -260,6 +264,8 @@ tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+
 rng.addEventListener('input',()=>ba.style.setProperty('--p',rng.value+'%'));
 show(0);
 document.getElementById('pp').innerHTML=pairs.map(p=>`<div class="row"><div><small>Before</small><img src="img/before-${p.k}.webp" alt=""></div><div><small>After</small><img src="img/after-${p.k}.webp" alt=""></div><div><h3>${esc(p.t)}</h3><ul>${p.why.map(w=>`<li><b>${esc(w[0])}.</b> ${esc(w[1])}</li>`).join('')}</ul></div></div>`).join('');
+const pimg=document.getElementById('pimg');
+document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{const m=b.dataset.m;pimg.src=`img/punkto-${m}.webp`;pimg.alt=`Punkto home page in English, ${m} mode`;document.querySelectorAll('.mode button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
 const strip=document.getElementById('strip');
 const step=d=>{const f=strip.querySelector('figure');strip.scrollBy({left:d*(f.offsetWidth+16),behavior:'smooth'})};
 document.querySelectorAll('.nav2 button').forEach(b=>b.addEventListener('click',()=>step(+b.dataset.d)));
