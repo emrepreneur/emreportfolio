@@ -37,6 +37,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px max(5vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);z-index:5}
 .top b{font-weight:800}
 .top nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+@media(max-width:600px){.top{padding:12px 16px;gap:8px}.top nav{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;width:100%;padding-bottom:4px;scrollbar-width:none}.top nav a{flex:none}.top nav::-webkit-scrollbar{display:none}}
 .top nav a{color:var(--ink);text-decoration:none}.top nav a:hover{color:var(--acc)}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero h1{font-size:clamp(38px,5.6vw,68px);font-weight:800;letter-spacing:-.03em;margin-bottom:22px}
@@ -90,8 +91,8 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <section class="band"><div class="wrap hero">
  <div>
   <h1>Marketing professional who designs and ships <span>product.</span></h1>
-  <p class="lede">I have spent six years in brand, growth and go-to-market work in Istanbul and Berlin. Lately most of my time goes into the product itself: redesigning the synch app, launching its paid search feature, and building Punkto, my own news product, from idea to live site.</p>
-  <p class="lede">These three case studies show how I work: start from the user and the business goal, make the decision, then make it look and read right.</p>
+  <p class="lede">I have spent six years in brand, growth and go-to-market work in Istanbul and Berlin. Lately most of my time goes into the product itself: what synch sells and how, how its app looks and works, and Punkto, a news product I built and run on my own.</p>
+  <p class="lede">I studied advertising design, and it still shapes how I work. I start from what people see and feel, then make sure the business decision underneath holds up.</p>
   <div class="facts"><div><b>6 yrs</b>brand, growth, GTM</div><div><b>74</b>app screens redesigned</div><div><b>3</b>languages in Punkto, built solo</div></div>
  </div>
  <div class="stage" aria-hidden="true"><img src="img/store-2.webp" alt=""><img src="img/store-1.webp" alt=""><img src="img/store-3.webp" alt=""></div>
@@ -113,7 +114,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .ba img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
 .ba .after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--p))}
 .ba .after img{height:100%;object-fit:cover;object-position:top}
-.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
 .knob{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:var(--acc);pointer-events:none}
 .knob::after{content:"";position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:var(--acc);box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .lbl{position:absolute;top:12px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(22,18,15,.78);color:#fff;pointer-events:none}
@@ -267,7 +268,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <section class="band case" id="punkto"><div class="wrap">
  <div class="kicker">Punkto · my own product · 2026</div>
  <h2>Punkto: Germany's news, every morning, in your language</h2>
- <div class="meta"><span><b>Role</b> founder and product lead</span><span><b>Live</b> <a href="https://www.punkto.fyi">punkto.fyi</a></span><span><b>Built with</b> Claude Code, Codex, GitHub, Vercel</span></div>
+ <div class="meta"><span><b>Role</b> founder and product lead</span><span><b>Live</b> <a href="https://www.punkto.fyi">punkto.fyi</a></span><span><b>Managing</b> an agentic team of Claude Code, Codex and a Grok bot</span></div>
  <div class="split">
   <div class="browser"><div class="bar"><i></i><i></i><i></i>&nbsp; punkto.fyi/en<span class="mode" role="group" aria-label="Theme"><button type="button" aria-pressed="true" data-m="light">Light</button><button type="button" aria-pressed="false" data-m="dark">Dark</button></span></div><img id="pimg" src="img/punkto-light.webp" alt="Punkto home page in English, light mode" loading="lazy"></div>
   <div>
