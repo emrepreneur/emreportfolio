@@ -133,6 +133,14 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px}
 .four figure{margin:0}.four img{width:100%;border-radius:20px;border:1px solid var(--line);display:block;background:#fff}
 .four figcaption{font-size:15px;margin-top:10px}.four figcaption b{display:block}
+.seg{display:inline-flex;gap:4px;background:light-dark(#ebe8e5,#2a282b);border-radius:999px;padding:4px;margin-top:10px}
+.seg button{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:999px;padding:0 18px;min-height:40px;background:transparent;color:var(--mute);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.seg button:focus-visible{outline:2px solid var(--acc)}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:22px}
+.five figure{margin:0}.five img{width:100%;border-radius:20px;border:1px solid var(--line);display:block}
+.five figcaption{font-size:14px;margin-top:8px;color:var(--mute)}.five figcaption b{display:block;color:var(--ink)}
+@media(max-width:860px){.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.tier,.plan{grid-template-columns:1fr}.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="band case" id="synch-app"><div class="wrap">
@@ -213,15 +221,12 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 
 <section class="band case" id="lily-first"><div class="wrap">
  <div class="kicker">synch · product direction</div>
- <h2>Lily first: show people why talking to Lily gets them better matches</h2>
- <div class="meta"><span><b>Role</b> product proposal and UX design, approved by the team as the v2 direction</span></div>
+ <h2>Lily first: from proposal to the app</h2>
+ <div class="meta"><span><b>Role</b> product proposal and UX design, approved by the team as the direction for v2</span></div>
  <p style="margin-top:20px">The app was a stack of tabs and Lily was one of them. But matches come from Lily getting to know you. I proposed five changes that put her at the centre and make that link visible: talk more, get better matches, come back.</p>
- <div class="four">
-  <figure><img src="img/after-home.webp" alt="Home opening with a Lily card and a meter of how well Lily knows you" loading="lazy" style="aspect-ratio:390/844;object-fit:cover;object-position:top"><figcaption><b>Home starts with Lily</b><span class="mute">Reply to her right away, and see how well she knows you, in words.</span></figcaption></figure>
-  <figure><img src="img/reveal.webp" alt="Match reveal screen with Lily's reason" loading="lazy"><figcaption><b>A match is a moment</b><span class="mute">One card, with Lily's reason up front.</span></figcaption></figure>
-  <figure><img src="img/knows.webp" alt="What Lily knows page where users can edit or delete what Lily learned" loading="lazy"><figcaption><b>What Lily knows</b><span class="mute">See it, fix it, delete it. Trust is part of the product.</span></figcaption></figure>
-  <figure><img src="img/checkin.webp" alt="Lily checking in after a match" loading="lazy"><figcaption><b>Lily checks in</b><span class="mute">A day after a match she asks how it is going, and learns from it.</span></figcaption></figure>
- </div>
+ <p>After the first build I went back to the core flow and redesigned it as v2.1. Home became the Lily tab, five tabs became four, and ask Lily moved inside Matches, where people already go to find someone.</p>
+ <div class="seg" role="group" aria-label="Show"><button type="button" aria-pressed="true" data-set="proposal">The proposal</button><button type="button" aria-pressed="false" data-set="v21">v2.1, going into the app</button></div>
+ <div class="four" id="four"></div>
 </div></section>
 
 <section class="band case" id="ask-lily"><div class="wrap">
@@ -268,7 +273,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <section class="band case" id="punkto"><div class="wrap">
  <div class="kicker">Punkto · my own product · 2026</div>
  <h2>Punkto: Germany's news, every morning, in your language</h2>
- <div class="meta"><span><b>Role</b> founder and product lead</span><span><b>Live</b> <a href="https://www.punkto.fyi">punkto.fyi</a></span><span><b>Built with</b> GitHub, Vercel, Clerk, Stripe</span><span><b>Managing</b> an agentic team of Claude Code, Codex and a Grok bot</span></div>
+ <div class="meta"><span><b>Role</b> founder and product lead</span><span><b>Live</b> <a href="https://www.punkto.fyi">punkto.fyi</a></span><span><b>Built with</b> GitHub, Vercel, Clerk, Stripe, Expo</span><span><b>Managing</b> an agentic team of Claude Code, Codex and a Grok bot</span></div>
  <div class="split">
   <div class="browser"><div class="bar"><i></i><i></i><i></i>&nbsp; punkto.fyi/en<span class="mode" role="group" aria-label="Theme"><button type="button" aria-pressed="true" data-m="light">Light</button><button type="button" aria-pressed="false" data-m="dark">Dark</button></span></div><img id="pimg" src="img/punkto-light.webp" alt="Punkto home page in English, light mode" loading="lazy"></div>
   <div>
@@ -276,6 +281,18 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
    <p>I designed the product end to end and built it by directing AI coding agents, then checked their work against the code and production data myself. That is how I caught an authentication gap in scheduled jobs, a data scoping bug, a timeout under load and misclassified categories.</p>
    <ol class="steps"><li>Collect stories from trusted outlets</li><li>Merge duplicates by meaning, rank by source trust and corroboration</li><li>Summarise, explain why it matters, translate</li><li>A simplified A2 German edition for learners</li></ol>
    <p class="mute" style="margin-top:18px">Growth so far has been fully organic, through SEO and community.</p>
+  </div>
+ </div>
+ <div class="app">
+  <h3 style="font-size:24px;margin:48px 0 6px">The Punkto app</h3>
+  <p class="mute">Designed in Figma for iOS and Android and tested on device with Expo. Not in the stores yet.</p>
+  <div class="seg mode2" role="group" aria-label="Theme"><button type="button" aria-pressed="true" data-m="light">Light</button><button type="button" aria-pressed="false" data-m="dark">Dark</button></div>
+  <div class="five">
+   <figure><img data-k="gazete" src="img/app-gazete-light.webp" alt="Punkto app, newspaper view" loading="lazy"><figcaption><b>Newspaper</b>All of today's stories on one page.</figcaption></figure>
+   <figure><img data-k="odak" src="img/app-odak-light.webp" alt="Punkto app, focus view" loading="lazy"><figcaption><b>Focus</b>One story at a time, swipe to the next.</figcaption></figure>
+   <figure><img data-k="haber" src="img/app-haber-light.webp" alt="Punkto app, story page" loading="lazy"><figcaption><b>The story</b>The summary, then why it matters.</figcaption></figure>
+   <figure><img data-k="a2" src="img/app-a2-light.webp" alt="Punkto app, simple German edition" loading="lazy"><figcaption><b>Deutsch A2</b>Every story in simple German, words explained.</figcaption></figure>
+   <figure><img data-k="end" src="img/app-end-light.webp" alt="Punkto app, end of the day screen" loading="lazy"><figcaption><b>Done for today</b>Ten stories, then it ends. No endless feed.</figcaption></figure>
   </div>
  </div>
 </div></section>
@@ -336,7 +353,16 @@ for(const [key,pairs] of Object.entries(sets)){
  document.getElementById('pp-'+key).innerHTML=pairs.map(p=>`<div class="row"><div><small>Before</small><img src="img/before-${p.k}.webp" alt=""></div><div><small>After</small><img src="img/after-${p.k}.webp" alt=""></div><div><h3>${esc(p.t)}</h3><ul>${p.why.map(w=>`<li><b>${esc(w[0])}.</b> ${esc(w[1])}</li>`).join('')}</ul></div></div>`).join('');
 }
 const pimg=document.getElementById('pimg');
-document.querySelectorAll('.mode button').forEach(b=>b.addEventListener('click',()=>{const m=b.dataset.m;pimg.src=`img/punkto-${m}.webp`;pimg.alt=`Punkto home page in English, ${m} mode`;document.querySelectorAll('.mode button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+const setTheme=m=>{pimg.src=`img/punkto-${m}.webp`;pimg.alt=`Punkto home page in English, ${m} mode`;document.querySelectorAll('.five img[data-k]').forEach(im=>im.src=`img/app-${im.dataset.k}-${m}.webp`);document.querySelectorAll('.mode button,.mode2 button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m))};
+document.querySelectorAll('.mode button,.mode2 button').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.m)));
+const lily={
+ proposal:[['after-home','Home starts with Lily','Reply to her right away, and see how well she knows you, in words.'],['reveal','A match is a moment','One card, with Lily\'s reason up front.'],['knows','What Lily knows','See it, fix it, delete it. Trust is part of the product.'],['checkin','Lily checks in','A day after a match she asks how it is going, and learns from it.']],
+ v21:[['v21-lily','Home becomes Lily','The app opens on Lily, who picks up from what you told her last time.'],['v21-newmatch','Matches arrive in the chat','Lily introduces someone in her own words, with the fit and a Say hi.'],['v21-modes','Three ways to talk','Get to know me, Coach me, Go deeper. Plain names instead of technical modes.'],['v21-matches','Where every match came from','From Lily, from ask Lily or from an AI assistant, with the latest message on each card.']]
+};
+const four=document.getElementById('four');
+const showLily=k=>{four.innerHTML=lily[k].map(f=>`<figure><img src="img/${f[0]}.webp" alt="${esc(f[1])}" style="aspect-ratio:390/844;object-fit:cover;object-position:top"><figcaption><b>${esc(f[1])}</b><span class="mute">${esc(f[2])}</span></figcaption></figure>`).join('');document.querySelectorAll('#lily-first .seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.set===k))};
+document.querySelectorAll('#lily-first .seg button').forEach(b=>b.addEventListener('click',()=>showLily(b.dataset.set)));
+showLily('proposal');
 const strip=document.getElementById('strip');
 const step=d=>{const f=strip.querySelector('figure');strip.scrollBy({left:d*(f.offsetWidth+16),behavior:'smooth'})};
 document.querySelectorAll('.nav2 button').forEach(b=>b.addEventListener('click',()=>step(+b.dataset.d)));
